@@ -1,4 +1,4 @@
-# This workflows will upload a Python Package using Twine when a release is created
+# Publish on updates to the upstream master branch only.
 # For more information see: https://help.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions#publishing-to-package-registries
 
 name: 'PyPI 📦   '
@@ -10,6 +10,7 @@ on:
 
 jobs:
   build-n-publish:
+    if: github.repository == 'Boulder-Investment-Technologies/lppls'
     name: 'PyPI 📦   '
     runs-on: ubuntu-latest
     steps:
