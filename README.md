@@ -100,10 +100,10 @@ lppls_model.plot_fit()
 # compute the confidence indicator
 res = lppls_model.mp_compute_nested_fits(
     workers=8,
-    window_size=120, 
-    smallest_window_size=30, 
-    outer_increment=1, 
-    inner_increment=5, 
+    window_size=120,
+    smallest_window_size=30,
+    outer_increment=1,
+    inner_increment=5,
     max_searches=25,
     filter_conditions_config={
         "m_min": 0.0,
@@ -158,6 +158,7 @@ This approach has been implemented in a subclass and can be used as follows...
 Thanks to @paulogonc for the code.
 ```python
 from lppls import lppls_cmaes
+
 lppls_model = lppls_cmaes.LPPLSCMAES(observations=observations)
 tc, m, w, a, b, c, c1, c2, O, D = lppls_model.fit(max_iteration=2500, pop_size=4)
 ```

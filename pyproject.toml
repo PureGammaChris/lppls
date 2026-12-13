@@ -4,6 +4,8 @@ line-length = 88
 exclude = ["notebooks/"]
 
 [tool.ruff.lint]
+# Keep the rule set used by the pinned Ruff 0.9 pre-commit hook across CI upgrades.
+select = ["E4", "E7", "E9", "F"]
 # E741: ambiguous variable name (O is used for Oscillations, a domain term)
 ignore = ["E741"]
 
